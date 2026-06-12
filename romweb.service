@@ -1,0 +1,13 @@
+[Unit]
+Description=ROMweb ROM sync manager
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/box/Code/romweb
+ExecStart=/usr/bin/python3 /home/box/Code/romweb/app.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target
